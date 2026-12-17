@@ -22,7 +22,7 @@
     "ccxt": "^4.5.58",
     "compression": "^1.8.2",
     "cors": "^2.8.6",
-    "express": "^5.2.1",
+    "express": "^5.3.0",
     "lightweight-charts": "^5.4.0",
     "react": "^19.3.1",
     "react-dom": "^19.2.6"
